@@ -3,9 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Autenticação</title>
+    <link
+      href="{{ url_for('static', filename='css/home.css') }}"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <p>Página inicial</p>
+    <div id="all">
+      <a href="/home" class="botao">Entrar com o Google</a>
+      <img src="../static/img/login.png" />
+    </div>
   </body>
 </html>
